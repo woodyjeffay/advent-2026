@@ -1,3 +1,8 @@
+"""
+vectorised solution to part 2 takes ~0.08s to run
+part 2 solution using loops takes ~4.66s
+"""
+
 from pathlib import Path
 import time
 import numpy as np
