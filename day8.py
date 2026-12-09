@@ -36,5 +36,5 @@ def password(start, length):
     return "".join(char_at(start - 1 + i) for i in range(length))
 
 
-print("Part 1:", password(1309, 16))                 # should match your brute-force answer
+print("Part 1:", password(1309, 16))            
 print("Part 2:",password(1309 + 100000000000000, 16))
