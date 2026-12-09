@@ -7,12 +7,10 @@ def step_number(n):
     #   Returns how many steps completed before that char.
     #   char_at adds 1 to get the step the char belongs to.
     #
-    # How we got the formula:
     #   Step 1 adds 1 char, step 2 adds 2, step 3 adds 3, ...
     #   So after m steps the total added is 1 + 2 + ... + m = m(m+1)/2.
     #   We want the biggest m where that total is still <= n:
     #     m(m+1)/2 <= n   ->   m^2 + m - 2n <= 0
-    # implies...
     return (-1 + math.isqrt(8 * n + 1)) // 2
 
 def source_index(k, j):
