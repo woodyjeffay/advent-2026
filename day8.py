@@ -1,6 +1,6 @@
 import math
 
-first = "nbwqgjfk"
+seed = "nbwqgjfk"
 
 def iteration(n):
     return (math.isqrt(8 * n + 1) - 1) // 2
@@ -10,13 +10,13 @@ def source_index(k, j):
 
 def char_at(p):
     # p is 0-based; hop back until we land inside the seed
-    while p >= len(first):
-        appended = p - len(first)
+    while p >= len(seed):
+        appended = p - len(seed)
         k = iteration(appended) + 1
-        block_start = len(first) + (k - 1) * k // 2
+        block_start = len(seed) + (k - 1) * k // 2
         j = p - block_start
         p = source_index(k, j)
-    return first[p]
+    return seed[p]
 
 def password(start, length):
     return "".join(char_at(start - 1 + i) for i in range(length))
