@@ -3,9 +3,8 @@ import math
 seed = "nbwqgjfk"
 
 def step_number(n):
-    # What it does:
-    #   n = how many chars past the end of the seed we are (0 = first appended char).
-    #   Returns how many steps were fully finished before that char.
+    #   n = how many chars past the end of the seed we are
+    #   Returns how many steps completed before that char.
     #   char_at adds 1 to get the step the char belongs to.
     #
     # How we got the formula:
